@@ -1,0 +1,14 @@
+2026-07-01 20:27:28 | INFO     | trading_bot | Placing BUY MARKET order: 10.0 BTCUSDT @ MARKET
+2026-07-01 20:27:28 | INFO     | trading_bot | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 10.0}
+2026-07-01 20:27:29 | ERROR    | trading_bot | Binance API error: APIError(code=-2019): Margin is insufficient.
+2026-07-01 20:27:29 | ERROR    | trading_bot | Order submission failed: API error (400): Margin is insufficient.
+2026-07-01 20:28:04 | INFO     | trading_bot | Placing BUY LIMIT order: 10.0 BTCUSDT @ 3500.0
+2026-07-01 20:28:04 | INFO     | trading_bot | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 10.0, 'price': 3500.0, 'timeInForce': 'GTC'}
+2026-07-01 20:28:04 | ERROR    | trading_bot | Binance API error: APIError(code=-2019): Margin is insufficient.
+2026-07-01 20:28:04 | ERROR    | trading_bot | Order submission failed: API error (400): Margin is insufficient.
+2026-07-01 20:33:10 | INFO     | trading_bot | Placing BUY MARKET order: 0.001 BTCUSDT @ MARKET
+2026-07-01 20:33:10 | INFO     | trading_bot | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-01 20:33:12 | INFO     | trading_bot | Order response: {'orderId': 18261916038, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ233276cac4d3fc606fed56', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782918192590}
+2026-07-01 20:34:17 | INFO     | trading_bot | Placing BUY MARKET order: 0.001 BTCUSDT @ MARKET
+2026-07-01 20:34:17 | INFO     | trading_bot | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-01 20:34:18 | INFO     | trading_bot | Order response: {'orderId': 18262085894, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ76623daecbdf1cb1bd3c80', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782918258749}

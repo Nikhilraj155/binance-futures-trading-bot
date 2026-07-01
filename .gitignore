@@ -24,10 +24,6 @@ env/
 *.swo
 *~
 
-# Logs
-logs/
-*.log
-!logs/trading_bot.log
 
 # OS files
 .DS_Store
